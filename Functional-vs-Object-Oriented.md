@@ -21,7 +21,7 @@ In an Object Oriented Program state (properties) and functions (methods) tend to
 ```javascript
 
 stateAndFunction = class {
-  	constructor() {
+    constructor() {
     	this.state = 0;
     }
 	increment() {
