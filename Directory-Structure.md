@@ -17,10 +17,6 @@ src
 
 ```
 
-Notes
-- **actions** consists of a main actions.js folder which imports the other actions into a single actions object.
-- **state** just consists of a state.js file for defining the initial state of the application.
-
 ## Components
 
 **components** consists of a component tree structure based on the shape of the application.
