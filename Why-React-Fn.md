@@ -41,7 +41,7 @@ export const updateGreeting = (fn) => (user, newGreeting) => {
 
 Import the action into actions...
 
-```
+```javascript
 
 import { updateGreeting } from './updateGreeting/updateGreeting.action'
 
