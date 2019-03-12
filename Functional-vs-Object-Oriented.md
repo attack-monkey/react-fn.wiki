@@ -39,13 +39,13 @@ State is represented by pure data-objects (no methods).
 Since objects don't have methods, they don't usually need classes or require extending.
 Less classes and extensions means less complexity.
 There is much less of a need for objects to reference other objects, meaning less errors, and easier tracking of changes to state.
-State changes are immutable ... `e.g. newState = myFunction(state)`, again meaning less errors. Finally in app-wide OOP state is stored in many different objects. In app-wide FP state is stored in a single state object.
+State changes are immutable ... `e.g. newState = myFunction(state)`, again meaning less errors. Finally in app-wide FP state is stored in a single state object, which makes it easy to see how the entire application state changes over time. In app-wide OOP state is stored in many different objects - making it nearly impossible to get an idea of the entire state. 
 
 ## The Functional Frontend
 
 The Functional Frontend separates State from Function.
 
-The function in this case is that which generates the **view** in entirity - let's call it `mainComponent`.
+The function in this case is that which generates the **view** in entirety - let's call it `mainComponent`.
 
 This could be expressed with something like...
 
