@@ -6,11 +6,12 @@ In a functional program state and function is separate...
 
 ```javascript
 
-const state = 0;
-
 function increment(state) {
   return state + 1;
 }
+
+const state = 0;
+const newState = increment(state); // 1
 
 ```
 
@@ -24,7 +25,7 @@ stateAndFunction = class {
     constructor() {
     	this.state = 0;
     }
-	increment() {
+    increment() {
     	this.state++;
     }
 }
@@ -63,7 +64,7 @@ Note how state represents the entire state of the application. That means at any
 
 The `mainComponent` takes in state and returns the view.
 
-Of course our application is not static. Events trigger changes in state, which in turn trigger a change in view.
+Of course an application is not static. Events trigger changes in state, which in turn trigger a change in view.
 
 Functions that alter state (or produce other side-effects) are generally known as **actions**. 
 
